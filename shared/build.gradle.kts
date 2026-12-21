@@ -34,7 +34,7 @@ kotlin {
         withJava()
         compilerOptions {
             jvmTarget.set(
-                org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_21
+                org.jetbrains.kotlin.gradle.dsl.JvmTarget.JVM_25
             )
         }
         androidResources{
