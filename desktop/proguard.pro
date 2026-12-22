@@ -1,2 +1,2 @@
 -ignorewarnings
--libraryjars <java.home>/jmods/java.base.jmod(!**.jar;!module-info.class)
+-dontoptimize
