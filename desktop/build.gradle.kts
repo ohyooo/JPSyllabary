@@ -41,7 +41,7 @@ compose {
                 }
             }
             buildTypes.release.proguard {
-                configurationFiles.from("proguard.pro")
+                isEnabled.set(false)
             }
         }
     }
